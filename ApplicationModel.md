@@ -29,7 +29,7 @@ Specific classes are:
 
 ### Object states ###
 
-![http://ndjin.googlecode.com/svn/trunk/docs/objectStates.png](http://ndjin.googlecode.com/svn/trunk/docs/objectStates.png)
+![objectStates.png](https://raw.githubusercontent.com/Softinnov/ndjin-docs/master/docs/objectStates.png)
 
 When a class (dataType) extends an existing class, it inherit of its states. So basically any class extending `Object` class automatically gets all its states.
 Of course each state could be overloaded or you can modify object state model itself to get custom behaviors.
