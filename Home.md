@@ -8,7 +8,7 @@ We provide here full documentation, samples of application, sources of tools and
 
 If you are a developer and you want to get direct to the code, check our tutorials.
 
-  * [5 minutes tutorial](5MinutesTutorial.md) to have a simple preview of what you can do.
+  * [5 minutes tutorial](5MinutesTutorial) to have a simple preview of what you can do.
   * [Blog tutorial](BlogTutorial.md) to get build a basic blog application.
   * [Java Tutorial](JavaTutorial.md) for java developers
   * [PHP Tutorial](PHPTutorial.md) for php developers
