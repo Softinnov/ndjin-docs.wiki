@@ -3,7 +3,7 @@
 ### Class Diagram ###
 Any application created on ndjin start with a default model.
 
-![http://ndjin.googlecode.com/svn/trunk/docs/applicationModel.png](http://ndjin.googlecode.com/svn/trunk/docs/applicationModel.png)
+![applicationModel.png](https://raw.githubusercontent.com/Softinnov/ndjin-docs/master/docs/applicationModel.png)
 
 Application model can be modified dynamically using ModelService.
 
