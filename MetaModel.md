@@ -1,6 +1,6 @@
 # Big Picture #
 
-![http://ndjin.googlecode.com/svn/trunk/docs/metamodel.png](http://ndjin.googlecode.com/svn/trunk/docs/metamodel.png)
+![metamodel.png](https://raw.githubusercontent.com/Softinnov/ndjin-docs/master/docs/metamodel.png)
 
 Due to limitation of our underlying data storage model, the metamodel cannot contain inheritance.
 
